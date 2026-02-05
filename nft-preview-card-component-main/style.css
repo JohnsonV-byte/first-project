@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.h{
+    font-family: 'Outfit', sans-serif ;
+    background-color:  hsl(217, 54%, 11%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main{
+    background-color: hsl(216, 50%, 16%) ;
+    width: 25%;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+
+
+
+}
+.image{
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.image>img{
+    width: 100%;
+    display: block;
+}
+.W{
+    margin-top: 20px;
+}
+.h2{margin: 15px 0;
+    font-weight: 600;
+    
+
+}
+.words{
+    color:hsl(215, 51%, 70%) ;
+
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+.a{
+    color: aqua;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10PX;
+
+}
+.din{
+    color: hsl(178, 100%, 50%) ;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+.time{
+    color: hsl(215, 51%, 70%) ;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+hr{
+    border: 1px solid  hsl(215, 32%, 27%);
+}
+.creator{
+    display: flex;
+    align-items: center;
+
+}
+.creator>img{
+    width: 30px;
+    border: 1px solid white;
+    border-radius: 50%;
+    margin-top: 10px;
+    margin-right: 10px;
+
+}
+.creator span{
+    
+    color: white;
+}
+.C{
+    color: hsl(215, 51%, 70%);
+}
